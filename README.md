@@ -81,12 +81,3 @@ Open `notebooks/habesha_process_water_analytics.ipynb`, then choose **Kernel →
 - Bisection is robust when a valid sign-changing bracket is available. Plain Newton's method can make an unsafe step from a poor initial guess; a bracketed or safeguarded method is preferable for a controller.
 - The rinse endpoint is sensitive to the model's decay parameter. Results should be interpreted with the sensitivity and synthetic-data limitations in mind.
 
-## Individual presentation and academic attribution
-
-This repository is maintained by **Genet Wegayehu Lakew** as an individual portfolio presentation. My stated contribution to the original project was working on the entire project and understanding all three chapters.
-
-The underlying university assignment was completed as **Group DS-6**. The original group members were Tizita Abebe Derseh, Getenesh Goche Erdaw, Redeit Sharew Nigussie, Mihret Demdmie Ejige, and Genet Wegayehu Lakew. This repository presents the project individually for portfolio purposes and does not claim that the original group assignment was solely authored by one person.
-
-## License
-
-No open-source license is currently provided. Please contact the relevant authors before reusing project materials.
