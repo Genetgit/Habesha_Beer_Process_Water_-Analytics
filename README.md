@@ -1,8 +1,5 @@
 # Habesha Process-Water Analytics
 
-**Individual portfolio project by Genet Wegayehu Lakew**  
-**Academic background:** Numerical Analysis (Math3051), Project B1, Group DS-6 — Debre Berhan University
-
 A Python-based numerical-analysis project that turns synthetic process-water sensor readings and a clean-in-place (CIP) rinse model into interpretable numerical results. The notebook implements numerical methods, checks convergence, quantifies uncertainty, performs sensitivity experiments, and generates data summaries and visualizations.
 
 > **Data integrity:** All numerical data in this project are synthetic teaching data. They are not official brewery, factory, or plant operational data.
