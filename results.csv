@@ -1,0 +1,37 @@
+chapter,quantity,value,unit
+Chapter 1,Mean flow Q̄,42.6,L/s
+Chapter 1,Sample std s,0.1414213562373095,L/s
+Chapter 1,Volume V,153.36,m3
+Chapter 1,First-order uncertainty ΔV,0.26520000000000005,m3
+Chapter 1,Quadrature 1-sigma uncertainty,0.23752827200146095,m3
+Chapter 1,Monte Carlo half-range,0.2622223484226538,m3
+Chapter 1,Monte Carlo std,0.11470482445084168,m3
+Chapter 1,Bootstrap std of V,0.1882686767719546,m3
+Chapter 2,Bisection root,5.238677978515625,time units
+Chapter 2,Bisection iterations,15.0,count
+Chapter 2,Newton root,5.238675406772377,time units
+Chapter 2,Newton iterations,5.0,count
+Chapter 2,Newton bad-start iterations,36.0,count
+Chapter 2,Newton bad-start min t visited,-52.633315857026744,time units
+Chapter 2,Safeguarded Newton iterations,5.0,count
+Chapter 2,Safeguarded Newton fallbacks,2.0,count
+Chapter 2,Fixed-point root,5.238679688787386,time units
+Chapter 2,Fixed-point iterations,11.0,count
+Chapter 2,g'(t*) for chosen lambda,0.2781117599259939,-
+Chapter 2,Lower lambda limit (-2/m),-11.082047823884569,-
+Chapter 2,Sweep root at a-10%,5.671614183811471,time units
+Chapter 2,Sweep root at a+10%,4.877217950997874,time units
+Chapter 2,Endpoint band plus,0.43293682392686605,time units
+Chapter 2,Endpoint band minus,0.36145940888673067,time units
+Chapter 2,Sensitivity slope numeric,-7.161117021248415,time units per unit a
+Chapter 2,Sensitivity slope analytic,-7.1605100773917485,time units per unit a
+Chapter 3,x1 Brewhouse,42.758491020878296,load units
+Chapter 3,x2 CIP/Cleaning,32.07354197116447,load units
+Chapter 3,x3 Bottling,34.97116121927652,load units
+Chapter 3,x4 Utilities/Treatment,22.741652432425305,load units
+Chapter 3,Gauss-Seidel iterations,7.0,count
+Chapter 3,Residual ||Ax-b||_inf,1.12958453257761e-07,load units
+Chapter 3,Max diff vs numpy,1.1837300917250104e-07,load units
+Chapter 3,Condition number (inf-norm),1.4315448457690574,-
+Chapter 3,Gauss-Seidel spectral radius,0.04846705664308615,-
+Chapter 3,Largest relative change after RHS bump,4.510973943292637,percent
